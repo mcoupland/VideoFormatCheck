@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoFormatCheck", "VideoFormatCheck.csproj", "{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Debug|x86.ActiveCfg = Debug|x86
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Debug|x86.Build.0 = Debug|x86
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Release|x86.ActiveCfg = Release|x86
+		{68EDAD20-001D-4807-92E7-3C8CCB9AEA7B}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAF1E740-154F-48FA-933C-C534F5992D1E}
+	EndGlobalSection
+EndGlobal
